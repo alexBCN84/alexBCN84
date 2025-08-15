@@ -1,6 +1,6 @@
-# Hi, I’m Alejandro
+# Hi, I'm Alejandro
 
-**Software Engineer – Frontend (React, React Native, TypeScript).**  
-I build scalable, accessible UI and pragmatic internal tools.
+Software Engineer - Frontend (TypeScript, React, React Native).
 
-**Interests:** performance, accessibility (WCAG), DX, RAG applications and interfaces for AI driven applications
+I build UI for web and mobile and small internal tools that make day-to-day work smoother. I keep things accessible and fast. 
+I sometimes prototype RAG ideas to see where they help and where they do not.
